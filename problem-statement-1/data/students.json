@@ -1,0 +1,19 @@
+{
+  "class": "B.E. CSE, Section A",
+  "test": "Internal Assessment 1",
+  "max_score": 100,
+  "students": [
+    {"roll_no": 1, "name": "Aarav Sharma", "scores": {"Data Structures": 78, "Operating Systems": 84, "Computer Networks": 71}},
+    {"roll_no": 2, "name": "Diya Patel", "scores": {"Data Structures": 92, "Operating Systems": 88, "Computer Networks": 94}},
+    {"roll_no": 3, "name": "Rohan Iyer", "scores": {"Data Structures": 65, "Operating Systems": 58, "Computer Networks": 70}},
+    {"roll_no": 4, "name": "Sneha Reddy", "scores": {"Data Structures": 81, "Operating Systems": 79, "Computer Networks": 85}},
+    {"roll_no": 5, "name": "Kabir Singh", "scores": {"Data Structures": 55, "Operating Systems": 62, "Computer Networks": 48}},
+    {"roll_no": 6, "name": "Ananya Krishnan", "scores": {"Data Structures": 88, "Operating Systems": 91, "Computer Networks": 83}},
+    {"roll_no": 7, "name": "Meera Nair", "scores": {"Data Structures": 73, "Operating Systems": 69, "Computer Networks": 77}},
+    {"roll_no": 8, "name": "Vikram Joshi", "scores": {"Data Structures": 60, "Operating Systems": 71, "Computer Networks": 66}},
+    {"roll_no": 9, "name": "Fatima Khan", "scores": {"Data Structures": 95, "Operating Systems": 87, "Computer Networks": 90}},
+    {"roll_no": 10, "name": "Arjun Menon", "scores": {"Data Structures": 47, "Operating Systems": 53, "Computer Networks": 58}},
+    {"roll_no": 11, "name": "Priya Das", "scores": {"Data Structures": 84, "Operating Systems": 76, "Computer Networks": 80}},
+    {"roll_no": 12, "name": "Rahul Verma", "scores": {"Data Structures": 69, "Operating Systems": 74, "Computer Networks": 63}}
+  ]
+}
