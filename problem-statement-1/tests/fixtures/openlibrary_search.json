@@ -1,0 +1,176 @@
+{
+  "numFound": 15271,
+  "start": 0,
+  "numFoundExact": true,
+  "num_found": 15271,
+  "documentation_url": "https://openlibrary.org/dev/docs/api/search",
+  "q": "computer security",
+  "offset": null,
+  "docs": [
+    {
+      "author_name": [
+        "William Stallings"
+      ],
+      "first_publish_year": 2007,
+      "key": "/works/OL1864988W",
+      "title": "Computer security"
+    },
+    {
+      "author_name": [
+        "Dieter Gollmann"
+      ],
+      "first_publish_year": 1999,
+      "key": "/works/OL1972543W",
+      "title": "Computer security"
+    },
+    {
+      "author_name": [
+        "Deborah Russell",
+        "Sr. G.T Gangemi",
+        "Rick Lehtinen"
+      ],
+      "first_publish_year": 1991,
+      "key": "/works/OL3701088W",
+      "title": "Computer Security Basics"
+    },
+    {
+      "author_name": [
+        "Michael T. Goodrich"
+      ],
+      "first_publish_year": 2011,
+      "key": "/works/OL15455592W",
+      "title": "Introduction to computer security"
+    },
+    {
+      "author_name": [
+        "Matt Bishop"
+      ],
+      "first_publish_year": 2002,
+      "key": "/works/OL8020217W",
+      "title": "Computer Security"
+    },
+    {
+      "author_name": [
+        "John R. Vacca"
+      ],
+      "first_publish_year": 2016,
+      "key": "/works/OL21695140W",
+      "title": "Cloud Computing Security"
+    },
+    {
+      "author_name": [
+        "Wenliang Du"
+      ],
+      "first_publish_year": 2017,
+      "key": "/works/OL26437652W",
+      "title": "Computer Security"
+    },
+    {
+      "author_name": [
+        "Edward G. Amoroso"
+      ],
+      "first_publish_year": 1994,
+      "key": "/works/OL2299599W",
+      "title": "Fundamentals of Computer Security Technology"
+    },
+    {
+      "author_name": [
+        "Wm. Arthur Conklin"
+      ],
+      "first_publish_year": 2004,
+      "key": "/works/OL15111427W",
+      "title": "Principles of computer security"
+    },
+    {
+      "author_name": [
+        "John Slavio"
+      ],
+      "first_publish_year": 2016,
+      "key": "/works/OL29648897W",
+      "title": "Hacking"
+    },
+    {
+      "author_name": [
+        "Michael Goodrich",
+        "Roberto Tamassia"
+      ],
+      "first_publish_year": 2011,
+      "key": "/works/OL21429042W",
+      "title": "Introduction to Computer Security"
+    },
+    {
+      "author_name": [
+        "Alfred Basta"
+      ],
+      "first_publish_year": 2008,
+      "key": "/works/OL8759801W",
+      "title": "Computer security and penetration testing"
+    },
+    {
+      "author_name": [
+        "Peter T. Davis"
+      ],
+      "first_publish_year": 1996,
+      "key": "/works/OL3366462W",
+      "title": "Computer security for dummies"
+    },
+    {
+      "author_name": [
+        "Robert C. Newman"
+      ],
+      "first_publish_year": 2009,
+      "key": "/works/OL7946212W",
+      "title": "Computer security"
+    },
+    {
+      "author_name": [
+        "William Stallings"
+      ],
+      "first_publish_year": 2012,
+      "key": "/works/OL16117079W",
+      "title": "Computer security"
+    },
+    {
+      "author_name": [
+        "Chuck Easttom"
+      ],
+      "first_publish_year": 2006,
+      "key": "/works/OL5839426W",
+      "title": "Computer security fundamentals"
+    },
+    {
+      "author_name": [
+        "William Stallings",
+        "Lawrie Brown"
+      ],
+      "first_publish_year": 2007,
+      "key": "/works/OL21422028W",
+      "title": "Computer Security : Principles and Practice"
+    },
+    {
+      "author_name": [
+        "Seymour Bosworth",
+        "Michel E. Kabay"
+      ],
+      "first_publish_year": 2002,
+      "key": "/works/OL16927461W",
+      "title": "Computer security handbook"
+    },
+    {
+      "author_name": [
+        "Adam Dodson"
+      ],
+      "first_publish_year": 2016,
+      "key": "/works/OL20754412W",
+      "title": "Hacking"
+    },
+    {
+      "author_name": [
+        "Day, Paul (Computer security expert)"
+      ],
+      "first_publish_year": 2014,
+      "key": "/works/OL21539875W",
+      "title": "Cyber attack"
+    }
+  ]
+}

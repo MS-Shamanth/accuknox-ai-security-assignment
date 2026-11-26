@@ -1,0 +1,5 @@
+requests>=2.31
+matplotlib>=3.7
+
+# tests
+pytest>=8.0
